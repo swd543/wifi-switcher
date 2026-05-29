@@ -1,0 +1,7 @@
+{
+  "homeSSID": "Your Home Wi-Fi SSID",
+  "homeLocation": "Home",
+  "defaultLocation": "Automatic",
+  "wifiService": "Wi-Fi",
+  "settleDelaySeconds": 1.0
+}
